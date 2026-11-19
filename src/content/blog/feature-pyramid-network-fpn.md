@@ -2,7 +2,7 @@
 title: "Feature Pyramid Network: Phát hiện vật thể ở nhiều kích thước"
 description: "Giải thích bottom-up pathway, top-down pathway và lateral connection trong FPN, cùng vai trò của feature pyramid trong object detection."
 pubDate: "2026-11-20"
-draft: true
+draft: false
 tags: ["fpn", "object detection", "computer vision"]
 ---
 
