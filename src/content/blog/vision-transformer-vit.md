@@ -1,8 +1,8 @@
 ---
 title: "Vision Transformer: Biến ảnh thành chuỗi patch như thế nào?"
 description: "Tìm hiểu patch embedding, positional embedding, class token và self-attention trong Vision Transformer, cùng chi phí và giới hạn của ViT."
-pubDate: "2026-11-25"
-draft: true
+pubDate: "2026-12-03"
+draft: false
 tags: ["vision transformer", "transformer", "computer vision"]
 ---
 
